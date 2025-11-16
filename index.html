@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Inicio de Sesion </title>
+    <link rel="stylesheet" href="style (inicio de secion).css"/>
+    <link rel="stylesheet" href="styles (menu lateral).css">
+</head>
+<body>
+
+<!--Menu lateral-->
+<header class="Menu">       
+    <div class="barra">
+        <h2>Menu<img src="Imagenes/lista_icono.png" alt=""></h2>
+        
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="proximamente.html">Usuario</a></li>
+            <li><a href="proximamente.html">Talleres</a></li>
+            <li><a href="proximamente.html">Inventarios</a></li>
+            <li><a href="principal.html">Edificios</a></li>   
+        </ul>
+       
+    </div>
+
+    <!--Barra superior-->
+    <nav class="barra_superior">
+        <div class="titulo">
+            EduAdmin Solution
+        </div>
+    </nav>
+    <div class="Centro"> 
+        <img src="Imagenes/logo hd.jpg" height="75%">
+    </div>
+
+    <div class="formulario">
+        <form method="post">
+            <div class="username">
+                <input type="text" required>
+                <label>Usuario</label>
+            </div>
+            <div class="username">
+                <input type="password" required>
+            <label>Contraseña</label>
+            </div>
+            <div class="recordar">¿Olvido su Contraseña?</div>
+            <input type="submit" value="Ingresar" onclick="window.location.href='principal.html'; return false;">
+            <div class="registrarse">
+                <a href="#">Registro</a>
+            </div>
+        </form>
+
+    </div>
+    
+
+</body>
+</html>

@@ -1,0 +1,30 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+.barra_superior{
+    background-color: #004aad;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    padding: 30px 50px;
+    color: white;
+}
+.titulo {
+    font-size: 1.5em;
+    font-weight: bold;
+    flex-grow: 1;
+    text-align: center; 
+}
+.logo_1 {
+    margin-left: 1150px;
+    margin-top: -60px;
+}
+.barra-de-busqueda{
+    text-align: center;
+    margin-top: -600000000000000000000000000000px;
+}
+
+        
+        

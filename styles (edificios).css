@@ -1,0 +1,71 @@
+html{
+    font-family: system-ui;
+}
+a{
+    text-decoration: none;
+}
+
+
+
+.wrap{
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  .column-2.carta{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 1rem;
+    row-gap: 1rem;
+  }
+  
+  .icon-taller{
+    display: flex;
+    align-items: center;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+  }
+  
+  .img-taller{
+    display: flex;
+    flex-basis: 25%;
+    justify-content: center;
+}
+
+  .img-taller img{
+    max-width: 100px;
+    max-height: 75px;
+  }
+  
+  .title-taller{
+    border: 1px solid #e5e5e5;
+    border-bottom: none;
+    border-top: none;
+    flex-basis: 60%;
+    padding: 0 1rem;
+  }
+  
+  .inventario {
+    color: rgb(0, 0, 0);
+    border: none;
+    border-radius: 1px;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+  .eslogan{
+    text-align: right;
+    flex-basis: 15%;
+    font-weight: bold;
+}
+  .logo{
+    display: flex;
+    justify-content: center;
+}
+.clase-barra{
+  display: flex;
+  justify-items: center;
+  max-width: 5px;
+  max-height: 5px;
+}
+
